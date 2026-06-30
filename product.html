@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Wireless Headphones | Product Page</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons for clean UI iconography -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+
+    <!-- Navigation Header -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight text-gray-900">SOUND<span>LAB</span></a>
+            <div class="flex items-center space-x-4">
+                <button class="p-2 text-gray-600 hover:text-gray-900 relative">
+                    <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+                    <span id="cart-count" class="absolute top-1 right-1 bg-black text-white text-xs w-4 h-4 rounded-full flex items-center justify-center font-bold hidden">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-x-12 gap-y-10">
+            
+            <!-- Left Column: Product Gallery -->
+            <div class="flex flex-col space-y-4">
+                <!-- Main Featured Image Container -->
+                <div class="aspect-square w-full bg-gray-100 rounded-2xl overflow-hidden border border-gray-200 shadow-sm flex items-center justify-center relative">
+                    <!-- Note: Using Unsplash placeholders with color overlays to simulate dynamic asset changes -->
+                    <img id="main-product-image" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80" alt="AeroTune X1 - Obsidian Black" class="w-full h-full object-cover object-center transition-all duration-300">
+                    <span class="absolute top-4 left-4 bg-black text-white text-xs uppercase tracking-widest px-3 py-1 rounded-full font-semibold">Best Seller</span>
+                </div>
+                
+                <!-- Thumbnail Carousel/Grid -->
+                <div class="grid grid-cols-4 gap-4">
+                    <button onclick="changeImage('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80', this)" class="thumb-btn aspect-square rounded-xl overflow-hidden bg-gray-100 border-2 border-black ring-2 ring-offset-2 ring-transparent">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200&auto=format&fit=crop&q=80" class="w-full h-full object-cover">
+                    </button>
+                    <button onclick="changeImage('https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&auto=format&fit=crop&q=80', this)" class="thumb-btn aspect-square rounded-xl overflow-hidden bg-gray-100 border border-gray-200">
+                        <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=200&auto=format&fit=crop&q=80" class="w-full h-full object-cover">
+                    </button>
+                    <button onclick="changeImage('https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&auto=format&fit=crop&q=80', this)" class="thumb-btn aspect-square rounded-xl overflow-hidden bg-gray-100 border border-gray-200">
+                        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=200&auto=format&fit=crop&q=80" class="w-full h-full object-cover">
+                    </button>
+                    <button onclick="changeImage('https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=800&auto=format&fit=crop&q=80', this)" class="thumb-btn aspect-square rounded-xl overflow-hidden bg-gray-100 border border-gray-200">
+                        <img src="https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=200&auto=format&fit=crop&q=80" class="w-full h-full object-cover">
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Column: Product Meta & Purchase Engine -->
+            <div class="flex flex-col justify-between space-y-6 lg:max-w-md">
+                
+                <!-- Product Identity -->
+                <div>
+                    <nav class="flex text-xs text-gray-500 font-medium tracking-wide uppercase mb-3 space-x-2">
+                        <a href="#" class="hover:text-black">Audio</a>
+                        <span>/</span>
+                        <a href="#" class="hover:text-black">Headphones</a>
+                    </nav>
+                    <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 mb-2">AeroTune X1</h1>
+                    <p class="text-lg font-medium text-gray-500">Wireless Hybrid ANC Headphones</p>
+                    
+                    <!-- Ratings Block -->
+                    <div class="flex items-center mt-3 space-x-3">
+                        <div class="flex text-amber-400 items-center">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current text-gray-200"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-600">4.8 (1,240 reviews)</span>
+                    </div>
+                </div>
+
+                <!-- Pricing Block -->
+                <div class="border-t border-b border-gray-200 py-4 flex items-baseline space-x-4">
+                    <span class="text-3xl font-bold text-gray-900">$249.00</span>
+                    <span class="text-lg text-gray-400 line-through">$299.00</span>
+                    <span class="text-sm font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md">Save $50</span>
+                </div>
+
+                <!-- Configuration Options -->
+                <div class="space-y-6">
+                    <!-- Variant Selector -->
+                    <div>
+                        <h3 class="text-sm font-medium text-gray-900 mb-3">Color: <span id="color-label" class="font-normal text-gray-500">Obsidian Black</span></h3>
+                        <div class="flex items-center space-x-3">
+                            <button onclick="selectColor('Obsidian Black', this)" class="w-8 h-8 rounded-full bg-gray-900 ring-2 ring-offset-2 ring-black focus:outline-none"></button>
+                            <button onclick="selectColor('Platinum Silver', this)" class="w-8 h-8 rounded-full bg-gray-300 ring-2 ring-offset-2 ring-transparent hover:ring-gray-300 focus:outline-none"></button>
+                            <button onclick="selectColor('Alpine Blue', this)" class="w-8 h-8 rounded-full bg-blue-700 ring-2 ring-offset-2 ring-transparent hover:ring-blue-300 focus:outline-none"></button>
+                        </div>
+                    </div>
+
+                    <!-- Quantity Selector -->
+                    <div>
+                        <h3 class="text-sm font-medium text-gray-900 mb-3">Quantity</h3>
+                        <div class="flex items-center border border-gray-300 rounded-lg w-32 bg-white overflow-hidden">
+                            <button onclick="adjustQty(-1)" class="w-10 h-10 flex items-center justify-center text-gray-500 hover:bg-gray-50 active:bg-gray-100 transition">
+                                <i data-lucide="minus" class="w-4 h-4"></i>
+                            </button>
+                            <span id="quantity-display" class="flex-1 text-center font-semibold text-gray-900 select-none">1</span>
+                            <button onclick="adjustQty(1)" class="w-10 h-10 flex items-center justify-center text-gray-500 hover:bg-gray-50 active:bg-gray-100 transition">
+                                <i data-lucide="plus" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Purchase Directives -->
+                <div class="space-y-3 pt-4">
+                    <button onclick="addToCart()" class="w-full bg-black text-white py-4 px-6 rounded-xl font-semibold hover:bg-gray-900 active:scale-[0.99] transition shadow-md flex items-center justify-center space-x-2">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        <span>Add to Bag</span>
+                    </button>
+                    <div class="flex items-center justify-center space-x-6 text-xs text-gray-500 pt-2">
+                        <div class="flex items-center space-x-1.5">
+                            <i data-lucide="truck" class="w-4 h-4 text-emerald-600"></i>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="flex items-center space-x-1.5">
+                            <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
+                            <span>2-Year Warranty</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Specifications Accordion -->
+                <div class="border-t border-gray-200 pt-6 mt-6 space-y-4">
+                    <!-- Drawer 1 -->
+                    <div class="border-b border-gray-200 pb-4">
+                        <button onclick="toggleAccordion('desc-panel', 'desc-icon')" class="w-full flex justify-between items-center text-left text-sm font-medium text-gray-900 focus:outline-none">
+                            <span>Product Overview</span>
+                            <i id="desc-icon" data-lucide="chevron-down" class="w-4 h-4 transform transition-transform duration-200"></i>
+                        </button>
+                        <div id="desc-panel" class="mt-2 text-sm text-gray-600 leading-relaxed hidden">
+                            Experience studio-quality audio isolation anywhere. The AeroTune X1 features custom 40mm dynamic drivers paired with adaptive hybrid Active Noise Cancellation (ANC), allowing you to eliminate ambient distraction or stay aware via Transparency Mode.
+                        </div>
+                    </div>
+
+                    <!-- Drawer 2 -->
+                    <div class="border-b border-gray-200 pb-4">
+                        <button onclick="toggleAccordion('spec-panel', 'spec-icon')" class="w-full flex justify-between items-center text-left text-sm font-medium text-gray-900 focus:outline-none">
+                            <span>Technical Specifications</span>
+                            <i id="spec-icon" data-lucide="chevron-down" class="w-4 h-4 transform transition-transform duration-200"></i>
+                        </button>
+                        <div id="spec-panel" class="mt-2 text-sm text-gray-600 space-y-1 hidden">
+                            <p><strong>Battery Life:</strong> Up to 45 hours (ANC off) / 30 hours (ANC on)</p>
+                            <p><strong>Bluetooth Variant:</strong> Bluetooth® 5.3 with multipoint pairing</p>
+                            <p><strong>Codecs Supported:</strong> AAC, SBC, aptX Adaptive</p>
+                            <p><strong>Charging Profile:</strong> USB-C Rapid Charge (10 min gives 5 hrs)</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Vanilla Javascript Logic Interactivity Wrapper -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // 1. Image Gallery Interactive Logic
+        function changeImage(src, activeThumb) {
+            document.getElementById('main-product-image').src = src;
+            
+            // Reset active ring borders for thumbnails
+            document.querySelectorAll('.thumb-btn').forEach(btn => {
+                btn.classList.remove('border-black', 'ring-2', 'ring-offset-2');
+                btn.classList.add('border-gray-200');
+            });
+            
+            // Apply active borders to selected thumbnail
+            activeThumb.classList.add('border-black', 'ring-2', 'ring-offset-2');
+            activeThumb.classList.remove('border-gray-200');
+        }
+
+        // 2. Color Variant Interactive Selection
+        function selectColor(colorName, selectedElement) {
+            document.getElementById('color-label').innerText = colorName;
+            
+            // Reset all color ring styling states
+            selectedElement.parentElement.querySelectorAll('button').forEach(btn => {
+                btn.classList.remove('ring-black');
+                btn.classList.add('ring-transparent');
+            });
+            
+            // Set active focus style configuration
+            selectedElement.classList.remove('ring-transparent');
+            selectedElement.classList.add('ring-black');
+        }
+
+        // 3. Incremental Quantity Processing
+        let globalQuantity = 1;
+        function adjustQty(amount) {
+            globalQuantity += amount;
+            if (globalQuantity < 1) globalQuantity = 1;
+            document.getElementById('quantity-display').innerText = globalQuantity;
+        }
+
+        // 4. Global Accordion Collapsible Dispatcher
+        function toggleAccordion(panelId, iconId) {
+            const panel = document.getElementById(panelId);
+            const icon = document.getElementById(iconId);
+            
+            if(panel.classList.contains('hidden')) {
+                panel.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                panel.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+
+        // 5. Basic Cart Value Multiplier Indicator Simulation
+        let virtualCartItemCount = 0;
+        function addToCart() {
+            virtualCartItemCount += globalQuantity;
+            const badge = document.getElementById('cart-count');
+            badge.innerText = virtualCartItemCount;
+            badge.classList.remove('hidden');
+            
+            // Alert notification loop wrapper feedback
+            alert(`Added ${globalQuantity} item(s) to your shopping bag.`);
+        }
+    </script>
+</body>
+</html>
